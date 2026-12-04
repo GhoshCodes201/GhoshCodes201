@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Arunaditya Ghosh — software builder</title>
+  <desc id="desc">A clean, dark navy portfolio hero with cyan accent text and a subtle pixel motif.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1225"/>
+      <stop offset="1" stop-color="#142743"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="22%" r="60%">
+      <stop stop-color="#1e7493" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#1e7493" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="440" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="440" rx="18" fill="url(#glow)"/>
+  <path d="M82 1v438" stroke="#42d8ed" stroke-opacity=".35"/>
+  <path d="M82 1h48" stroke="#42d8ed" stroke-width="3"/>
+  <path d="M82 439h48" stroke="#42d8ed" stroke-width="3"/>
+
+  <g fill="#57dff0" opacity=".8">
+    <rect x="1030" y="72" width="12" height="12"/>
+    <rect x="1050" y="72" width="12" height="12" opacity=".5"/>
+    <rect x="1030" y="92" width="12" height="12" opacity=".35"/>
+    <rect x="1070" y="92" width="12" height="12" opacity=".65"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="600" y="112" fill="#62d9e9" font-size="19" font-weight="600" letter-spacing="5">HI, I'M</text>
+    <text x="600" y="202" fill="#f5f8ff" font-size="58" font-weight="700" letter-spacing="1.5">ARUNADITYA GHOSH</text>
+    <path d="M530 229h140" stroke="#53d7e8" stroke-width="3" stroke-linecap="round"/>
+    <text x="600" y="286" fill="#c5d2e7" font-size="31" font-weight="600">I build software solutions.</text>
+    <text x="600" y="335" fill="#98a9c2" font-size="17" letter-spacing=".4">Developer by choice. Builder by obsession.</text>
+    <text x="600" y="384" fill="#62d9e9" font-size="14" letter-spacing="3">CSE  /  INDIA  /  OPEN SOURCE</text>
+  </g>
+</svg>

@@ -1,95 +1,68 @@
 <div align="center">
 
-<img src="./assets/neon-city-pixel.svg" width="100%" alt="Pixel-art neon city with a glass-style profile panel for Arunaditya Ghosh" />
+<img src="./assets/portfolio-hero.svg" width="100%" alt="Dark navy portfolio banner introducing Arunaditya Ghosh as a software builder" />
 
-<a href="https://github.com/GhoshCodes201?tab=repositories"><img src="https://img.shields.io/badge/OPEN-PROJECTS-ff5aa5?style=for-the-badge&logo=github&logoColor=white" alt="Browse all projects" /></a>
-<a href="https://gitora.onrender.com/"><img src="https://img.shields.io/badge/LAUNCH-GITORA-48e5f5?style=for-the-badge&logo=github&logoColor=111827" alt="Open Gitora" /></a>
-<img src="https://komarev.com/ghpvc/?username=GhoshCodes201&style=for-the-badge&color=7c2d70&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://github.com/GhoshCodes201?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-142743?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" /></a>
+<a href="https://www.linkedin.com/in/arunaditya-ghosh-b0b81b293"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://gitora.onrender.com/"><img src="https://img.shields.io/badge/OPEN-GITORA-37B8D0?style=for-the-badge&logo=github&logoColor=white" alt="Open Gitora" /></a>
 
 </div>
-
----
-
-## `// WHOAMI`
-
-Computer science student from India. I build useful software across developer tools, AI experiments, and products that turn late-night ideas into working code.
-
-> **Developer by choice. Builder by obsession.**
-
-## `// FEATURED BUILDS`
-
-<details open>
-  <summary><strong>Gitora</strong> · <code>Python</code> <code>TypeScript</code> <code>developer tools</code></summary>
-
-  Turns GitHub activity into developer insights—covering consistency, project quality, and open-source signals.
-
-  **Explore:** [Repository](https://github.com/GhoshCodes201/gitora) · [Live demo](https://gitora.onrender.com/)
-
-</details>
-
-<details>
-  <summary><strong>DevPal AI</strong> · <code>TypeScript</code> <code>VS Code</code> <code>AI</code></summary>
-
-  A coding assistant for VS Code with local Ollama support and optional cloud providers.
-
-  **Explore:** [Repository](https://github.com/GhoshCodes201/devpal-ai)
-
-</details>
-
-<details>
-  <summary><strong>P7</strong> · <code>Python</code> <code>travel</code> <code>India</code></summary>
-
-  An open-source India travel platform for destination discovery, trip planning, budgets, guides, and maps.
-
-  **Explore:** [Repository](https://github.com/GhoshCodes201/P7)
-
-</details>
-
-<details>
-  <summary><strong>MAT Standards Chatbot</strong> · <code>Python</code> <code>AI</code> <code>knowledge graphs</code></summary>
-
-  A research project exploring AI and knowledge graphs for healthcare information access.
-
-  **Explore:** [Repository](https://github.com/GhoshCodes201/MATCHATBOT_Repo)
-
-</details>
-
-<details>
-  <summary><strong>More experiments</strong> · security · automation · hackathons</summary>
-
-  - [SentinelX](https://github.com/GhoshCodes201/SentinelX) — Python web pentesting toolkit
-  - [Pentest Toolkit](https://github.com/GhoshCodes201/pentest-toolkit) — modular security tooling for authorized labs and learning
-  - [One-Tap Emergency Assistant](https://github.com/GhoshCodes201/YELLOWNARCISO_AMUHACKS5.0) — AMUHACKS 5.0 project
-  - [Lead-Gen Automation](https://github.com/GhoshCodes201/Lead-Gen-Automation-Python)
-  - [Outpatient Bookings](https://github.com/GhoshCodes201/outpatient-bookings)
-  - [Superplane](https://github.com/GhoshCodes201/superplane)
-
-  [Browse every public repository →](https://github.com/GhoshCodes201?tab=repositories)
-
-</details>
-
-## `// LOADOUT`
-
-<p>
-  <img src="https://img.shields.io/badge/Python-ff5aa5?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-48e5f5?style=for-the-badge&logo=typescript&logoColor=111827" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-ffe27a?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-9d7bff?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/FastAPI-57d6b0?style=for-the-badge&logo=fastapi&logoColor=111827" alt="FastAPI" />
-</p>
-
-## `// ACTIVITY`
-
-My contribution calendar is just below this README. For the code behind the pixels, [browse the repositories →](https://github.com/GhoshCodes201?tab=repositories)
 
 ---
 
 <div align="center">
 
-### Thanks for dropping into my corner of the city ✨
-
-[Pick a project and explore →](https://github.com/GhoshCodes201?tab=repositories)
-
-<sub>Design cues: <a href="https://beydemirfurkan.github.io/awesome-github-profile/">Glassmorphism Hero</a>, <a href="https://beydemirfurkan.github.io/awesome-github-profile/">Cyberpunk Neon</a>, and the gallery’s collapsible-projects pattern. Custom pixel-art banner retained.</sub>
+[ABOUT](#about-me)　·　[PROJECTS](#selected-projects)　·　[TOOLKIT](#toolkit)　·　[CONTACT](#keep-in-touch)
 
 </div>
+
+## About Me
+
+I'm a CSE developer based in India who enjoys turning ideas into useful software. My projects span developer tools, AI experiments, and web products, with a focus on practical solutions.
+
+## Selected Projects
+
+### [Gitora](https://github.com/GhoshCodes201/gitora)
+
+Turns GitHub activity into developer intelligence by distilling activity, consistency, project quality, and open-source signals.
+
+**Built with:** Python · TypeScript　|　[Repository](https://github.com/GhoshCodes201/gitora) · [Live demo](https://gitora.onrender.com/)
+
+### [DevPal AI](https://github.com/GhoshCodes201/devpal-ai)
+
+A VS Code coding assistant with local Ollama support and optional cloud providers.
+
+**Built with:** TypeScript · VS Code　|　[Explore the repository](https://github.com/GhoshCodes201/devpal-ai)
+
+### [P7 — India Travel](https://github.com/GhoshCodes201/P7)
+
+An open-source travel platform for exploring destinations, planning trips, budgeting, guides, and maps.
+
+**Built with:** Python　|　[Explore the repository](https://github.com/GhoshCodes201/P7)
+
+<details>
+  <summary><strong>More projects & experiments</strong></summary>
+
+  - [MAT Standards Chatbot](https://github.com/GhoshCodes201/MATCHATBOT_Repo) — AI-driven MAT standards chatbot for public health
+  - [One-Tap Emergency Assistant](https://github.com/GhoshCodes201/YELLOWNARCISO_AMUHACKS5.0) — AMUHACKS 5.0 project
+  - [Lead-Gen Automation](https://github.com/GhoshCodes201/Lead-Gen-Automation-Python)
+  - [Outpatient Bookings](https://github.com/GhoshCodes201/outpatient-bookings)
+  - [Superplane](https://github.com/GhoshCodes201/superplane)
+
+  [Browse all public repositories →](https://github.com/GhoshCodes201?tab=repositories)
+
+</details>
+
+## Toolkit
+
+<p>
+  <img src="https://img.shields.io/badge/Python-142743?style=flat-square&logo=python&logoColor=62D9E9" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-142743?style=flat-square&logo=typescript&logoColor=62D9E9" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-142743?style=flat-square&logo=javascript&logoColor=62D9E9" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-142743?style=flat-square&logo=react&logoColor=62D9E9" alt="React" />
+  <img src="https://img.shields.io/badge/FastAPI-142743?style=flat-square&logo=fastapi&logoColor=62D9E9" alt="FastAPI" />
+</p>
+
+## Keep In Touch
+
+For project conversations or collaborations, find me on [LinkedIn](https://www.linkedin.com/in/arunaditya-ghosh-b0b81b293) or explore my [GitHub repositories](https://github.com/GhoshCodes201?tab=repositories).
