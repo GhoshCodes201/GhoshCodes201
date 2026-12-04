@@ -1,34 +1,74 @@
 <div align="center">
 
-<img src="./assets/neon-city-pixel.svg" width="100%" alt="Pixel-art neon city skyline with glassmorphism profile card for Arunaditya Ghosh" />
+<img src="./assets/neon-city-pixel.svg" width="100%" alt="Pixel-art neon city with a glass-style profile panel for Arunaditya Ghosh" />
 
-<a href="https://github.com/GhoshCodes201?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-ff5aa5?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" /></a>
-<a href="https://gitora.onrender.com/"><img src="https://img.shields.io/badge/PLAY-GITORA-48e5f5?style=for-the-badge&logo=github&logoColor=111827" alt="Try Gitora" /></a>
+<a href="https://github.com/GhoshCodes201?tab=repositories"><img src="https://img.shields.io/badge/OPEN-PROJECTS-ff5aa5?style=for-the-badge&logo=github&logoColor=white" alt="Browse all projects" /></a>
+<a href="https://gitora.onrender.com/"><img src="https://img.shields.io/badge/LAUNCH-GITORA-48e5f5?style=for-the-badge&logo=github&logoColor=111827" alt="Open Gitora" /></a>
 <img src="https://komarev.com/ghpvc/?username=GhoshCodes201&style=for-the-badge&color=7c2d70&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## Player one: Arunaditya Ghosh 👾
+## `// WHOAMI`
 
-Computer science student from India, building useful things with code. Into developer tools, AI experiments, and turning late-night ideas into working software.
+Computer science student from India. I build useful software across developer tools, AI experiments, and products that turn late-night ideas into working code.
 
-- 🔭 Building **P7** — an open-source travel platform for exploring India
-- 🤖 Created **Gitora** — GitHub activity, distilled into developer insights
-- 🧰 Making **DevPal AI** — a free, offline-friendly coding assistant for VS Code
-- 🌱 Always learning. Always shipping.
+> **Developer by choice. Builder by obsession.**
 
-## Missions in progress
+## `// FEATURED BUILDS`
 
-| Project | Mission |
-| --- | --- |
-| [Gitora](https://github.com/GhoshCodes201/gitora) | Developer intelligence from GitHub activity, consistency, and project quality. [Live demo ↗](https://gitora.onrender.com/) |
-| [DevPal AI](https://github.com/GhoshCodes201/devpal-ai) | A free VS Code coding assistant with local Ollama support and optional cloud providers. |
-| [P7](https://github.com/GhoshCodes201/P7) | An open-source India travel platform, with trip planning, destination guides, and maps in the works. |
-| [MAT Standards Chatbot](https://github.com/GhoshCodes201/MATCHATBOT_Repo) | A research project exploring AI and knowledge graphs for healthcare information access. |
+<details open>
+  <summary><strong>Gitora</strong> · <code>Python</code> <code>TypeScript</code> <code>developer tools</code></summary>
 
-## Loadout
+  Turns GitHub activity into developer insights—covering consistency, project quality, and open-source signals.
+
+  **Explore:** [Repository](https://github.com/GhoshCodes201/gitora) · [Live demo](https://gitora.onrender.com/)
+
+</details>
+
+<details>
+  <summary><strong>DevPal AI</strong> · <code>TypeScript</code> <code>VS Code</code> <code>AI</code></summary>
+
+  A coding assistant for VS Code with local Ollama support and optional cloud providers.
+
+  **Explore:** [Repository](https://github.com/GhoshCodes201/devpal-ai)
+
+</details>
+
+<details>
+  <summary><strong>P7</strong> · <code>Python</code> <code>travel</code> <code>India</code></summary>
+
+  An open-source India travel platform for destination discovery, trip planning, budgets, guides, and maps.
+
+  **Explore:** [Repository](https://github.com/GhoshCodes201/P7)
+
+</details>
+
+<details>
+  <summary><strong>MAT Standards Chatbot</strong> · <code>Python</code> <code>AI</code> <code>knowledge graphs</code></summary>
+
+  A research project exploring AI and knowledge graphs for healthcare information access.
+
+  **Explore:** [Repository](https://github.com/GhoshCodes201/MATCHATBOT_Repo)
+
+</details>
+
+<details>
+  <summary><strong>More experiments</strong> · security · automation · hackathons</summary>
+
+  - [SentinelX](https://github.com/GhoshCodes201/SentinelX) — Python web pentesting toolkit
+  - [Pentest Toolkit](https://github.com/GhoshCodes201/pentest-toolkit) — modular security tooling for authorized labs and learning
+  - [One-Tap Emergency Assistant](https://github.com/GhoshCodes201/YELLOWNARCISO_AMUHACKS5.0) — AMUHACKS 5.0 project
+  - [Lead-Gen Automation](https://github.com/GhoshCodes201/Lead-Gen-Automation-Python)
+  - [Outpatient Bookings](https://github.com/GhoshCodes201/outpatient-bookings)
+  - [Superplane](https://github.com/GhoshCodes201/superplane)
+
+  [Browse every public repository →](https://github.com/GhoshCodes201?tab=repositories)
+
+</details>
+
+## `// LOADOUT`
 
 <p>
   <img src="https://img.shields.io/badge/Python-ff5aa5?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -38,14 +78,20 @@ Computer science student from India, building useful things with code. Into deve
   <img src="https://img.shields.io/badge/FastAPI-57d6b0?style=for-the-badge&logo=fastapi&logoColor=111827" alt="FastAPI" />
 </p>
 
-## High scores
+## `// LIVE TELEMETRY`
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&show_icons=true&hide_border=true&rank_icon=github&theme=radical" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhoshCodes201&layout=compact&hide_border=true&theme=radical" alt="Most-used languages" />
-  <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GhoshCodes201&theme=radical&hide_border=true" alt="GitHub contribution streak" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&show_icons=true&hide_border=true&rank_icon=github&theme=radical">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&show_icons=true&hide_border=true&rank_icon=github&theme=default">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&show_icons=true&hide_border=true&rank_icon=github&theme=radical" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GhoshCodes201&layout=compact&hide_border=true&theme=radical">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GhoshCodes201&layout=compact&hide_border=true&theme=default">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhoshCodes201&layout=compact&hide_border=true&theme=radical" alt="Most-used languages" />
+  </picture>
+</p>
 
 ---
 
@@ -53,6 +99,8 @@ Computer science student from India, building useful things with code. Into deve
 
 ### Thanks for dropping into my corner of the city ✨
 
-<a href="https://github.com/GhoshCodes201">Pick a project and explore →</a>
+[Pick a project and explore →](https://github.com/GhoshCodes201?tab=repositories)
+
+<sub>Design cues: <a href="https://beydemirfurkan.github.io/awesome-github-profile/">Glassmorphism Hero</a>, <a href="https://beydemirfurkan.github.io/awesome-github-profile/">Cyberpunk Neon</a>, and the gallery’s collapsible-projects pattern. Custom pixel-art banner retained.</sub>
 
 </div>
