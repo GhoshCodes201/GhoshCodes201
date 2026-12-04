@@ -30,17 +30,17 @@ Turns GitHub activity into developer intelligence by distilling activity, consis
 
 **Built with:** Python · TypeScript　|　[Repository](https://github.com/GhoshCodes201/gitora) · [Live demo](https://gitora.onrender.com/)
 
+### [P7 — India Travel](https://github.com/GhoshCodes201/P7)
+
+An India travel-platform project in early development: the foundation and initial ingestion/search components are in place; full data coverage remains in progress.
+
+**Built with:** Next.js · TypeScript · Python　|　[Explore the repository](https://github.com/GhoshCodes201/P7)
+
 ### [DevPal AI](https://github.com/GhoshCodes201/devpal-ai)
 
 A VS Code coding assistant with local Ollama support and optional cloud providers.
 
 **Built with:** TypeScript · VS Code　|　[Explore the repository](https://github.com/GhoshCodes201/devpal-ai)
-
-### [P7 — India Travel](https://github.com/GhoshCodes201/P7)
-
-An open-source travel platform for exploring destinations, planning trips, budgeting, guides, and maps.
-
-**Built with:** Python　|　[Explore the repository](https://github.com/GhoshCodes201/P7)
 
 <details>
   <summary><strong>More projects & experiments</strong></summary>
