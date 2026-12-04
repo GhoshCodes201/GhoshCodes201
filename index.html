@@ -139,6 +139,17 @@
     .contact h2 { max-width: 780px; }
     .contact p { max-width: 500px; margin: 20px 0 0; color: #b4b4ad; font-size: 14px; line-height: 1.85; }
     .contact-actions { display: flex; flex-direction: column; gap: 10px; min-width: 210px; }
+    .email-card { padding: 17px 18px 15px; border: 1px solid #56564e; border-radius: 18px; background: rgba(255,255,255,.035); transition: border-color .2s ease, background .2s ease; }
+    .email-card:hover { border-color: var(--orange); background: rgba(255,91,46,.055); }
+    .email-card-top, .email-card-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .email-card-top { margin-bottom: 13px; color: #aaa99f; font: 9px var(--mono); letter-spacing: .13em; text-transform: uppercase; }
+    .email-spark { color: var(--orange); font-size: 16px; }
+    .email-address { display: block; color: var(--orange); font-size: 14px; font-weight: 800; letter-spacing: -.035em; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
+    .email-address:hover { color: #ff9272; }
+    .email-card-bottom { margin-top: 12px; padding-top: 11px; border-top: 1px solid #393932; color: #aaa99f; font: 9px var(--mono); }
+    .email-copy { padding: 5px 0 5px 8px; border: 0; color: var(--orange); background: transparent; font: 700 9px var(--mono); cursor: pointer; white-space: nowrap; }
+    .email-copy:hover { color: var(--orange); }
+    .email-copy-status { min-height: 1em; margin-top: 5px; color: #f2be69; font: 9px var(--mono); }
     .contact-actions .button-primary { color: var(--dark); background: var(--orange); border-color: var(--orange); }
     .contact-actions .button-primary:hover { background: #ff7953; }
     .contact-actions .button-light { border-color: #56564e; color: var(--paper); }
@@ -274,7 +285,7 @@
       <div class="wrap about-layout"><div><div class="section-number">02 / A little about me</div><h2 id="about-title">Curious<br>by default.</h2></div><div class="about-copy"><p>I’m a <strong>CSE developer based in India</strong>. My work moves between developer tools, AI-assisted workflows, and products that solve practical problems.</p><p>I like learning by building, working across the stack, and making the moving parts fit together—from a useful interface to the systems underneath it.</p><div class="toolkit" aria-label="Tools appearing across public projects"><span class="tool">Python</span><span class="tool">TypeScript</span><span class="tool">React</span><span class="tool">Next.js</span><span class="tool">FastAPI</span><span class="tool">PostgreSQL</span><span class="tool">Ollama</span><span class="tool">Docker</span></div><div class="about-note">Tools shown here appear across my public repositories—not a claim of equal depth in every technology.</div></div></div>
     </section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="wrap contact-layout"><div><div class="section-number">03 / Contact</div><h2 id="contact-title">Got a good<br>problem to solve?</h2><p>For a project conversation, collaboration, or just to connect, find me on LinkedIn or see what I’m building on GitHub.</p></div><div class="contact-actions"><a class="button button-primary" href="https://www.linkedin.com/in/arunaditya-ghosh-b0b81b293" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span class="arrow" aria-hidden="true">↗</span></a><a class="button button-light" href="https://github.com/GhoshCodes201" target="_blank" rel="noopener noreferrer">Follow on GitHub <span class="arrow" aria-hidden="true">↗</span></a></div></div></section>
+    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="wrap contact-layout"><div><div class="section-number">03 / Contact</div><h2 id="contact-title">Got a good<br>problem to solve?</h2><p>For a project conversation, collaboration, or just to connect, email me or find me on LinkedIn and GitHub.</p></div><div class="contact-actions"><div class="email-card"><div class="email-card-top"><span>BEST WAY TO REACH ME</span><span class="email-spark" aria-hidden="true">✳</span></div><a class="email-address" href="mailto:arunadityagoffical@gmail.com">arunadityagoffical@gmail.com</a><div class="email-card-bottom"><span>CLICK TO WRITE</span><button class="email-copy" type="button">COPY ADDRESS ↗</button></div><div class="email-copy-status" role="status" aria-live="polite"></div></div><a class="button button-light" href="https://www.linkedin.com/in/arunaditya-ghosh-b0b81b293" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span class="arrow" aria-hidden="true">↗</span></a><a class="button button-light" href="https://github.com/GhoshCodes201" target="_blank" rel="noopener noreferrer">Follow on GitHub <span class="arrow" aria-hidden="true">↗</span></a></div></div></section>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><div class="footer-note">© <span id="year">2026</span> ARUNADITYA GHOSH · BUILT WITH INTENT</div><div class="footer-links"><a href="https://github.com/GhoshCodes201" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/arunaditya-ghosh-b0b81b293" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div></div></footer>
   <script>
@@ -294,6 +305,32 @@
       }
     });
     document.querySelector('#year').textContent = new Date().getFullYear();
+    const emailCopyButton = document.querySelector('.email-copy');
+    const emailCopyStatus = document.querySelector('.email-copy-status');
+    const emailAddress = 'arunadityagoffical@gmail.com';
+    emailCopyButton.addEventListener('click', async () => {
+      try {
+        if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(emailAddress);
+        } else {
+          const field = document.createElement('textarea');
+          field.value = emailAddress;
+          field.setAttribute('readonly', '');
+          field.style.position = 'fixed';
+          field.style.opacity = '0';
+          document.body.appendChild(field);
+          field.select();
+          const copied = document.execCommand('copy');
+          field.remove();
+          if (!copied) throw new Error('Clipboard unavailable');
+        }
+        emailCopyButton.textContent = 'COPIED ✓';
+        emailCopyStatus.textContent = 'Email copied to clipboard.';
+      } catch {
+        emailCopyButton.textContent = 'SELECT EMAIL ↑';
+        emailCopyStatus.textContent = 'Copy unavailable—select the address above.';
+      }
+    });
   </script>
 </body>
 </html>
