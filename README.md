@@ -78,20 +78,9 @@ Computer science student from India. I build useful software across developer to
   <img src="https://img.shields.io/badge/FastAPI-57d6b0?style=for-the-badge&logo=fastapi&logoColor=111827" alt="FastAPI" />
 </p>
 
-## `// LIVE TELEMETRY`
+## `// ACTIVITY`
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&show_icons=true&hide_border=true&rank_icon=github&theme=radical">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&show_icons=true&hide_border=true&rank_icon=github&theme=default">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&show_icons=true&hide_border=true&rank_icon=github&theme=radical" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GhoshCodes201&layout=compact&hide_border=true&theme=radical">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GhoshCodes201&layout=compact&hide_border=true&theme=default">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GhoshCodes201&layout=compact&hide_border=true&theme=radical" alt="Most-used languages" />
-  </picture>
-</p>
+My contribution calendar is just below this README. For the code behind the pixels, [browse the repositories →](https://github.com/GhoshCodes201?tab=repositories)
 
 ---
 
