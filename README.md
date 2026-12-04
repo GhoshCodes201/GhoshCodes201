@@ -2,6 +2,8 @@
 
 <img src="./assets/portfolio-hero.svg" width="100%" alt="Dark navy portfolio banner introducing Arunaditya Ghosh as a software builder" />
 
+<a href="https://ghoshcodes201.github.io/"><img src="https://img.shields.io/badge/OPEN-PERSONAL%20PORTFOLIO-23BFD3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open personal portfolio website" /></a>
+
 <a href="https://github.com/GhoshCodes201?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-142743?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" /></a>
 <a href="https://www.linkedin.com/in/arunaditya-ghosh-b0b81b293"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="https://gitora.onrender.com/"><img src="https://img.shields.io/badge/OPEN-GITORA-37B8D0?style=for-the-badge&logo=github&logoColor=white" alt="Open Gitora" /></a>
