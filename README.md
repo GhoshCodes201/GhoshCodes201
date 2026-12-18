@@ -30,13 +30,17 @@ Every hero needs an origin story. These are the builds that show how I work.
 
 **[Gitora](https://github.com/GhoshCodes201/gitora)** · [Live demo](https://gitora.onrender.com/)
 
+Gitora turns raw GitHub activity into a developer intelligence score: activity, consistency, project quality, and open-source signal.
+
 <div align="center">
 
 <img src="assets/panel-p7.svg" width="100%" alt="Comic project panel for P7, an open-source India travel platform with maps, guides, and trip planning.">
 
 </div>
 
-**[P7 — India Travel](https://github.com/GhoshCodes201/P7)** · Early-stage: foundation and ingestion/search are in place; full data coverage is still in progress.
+**[P7 — India Travel](https://github.com/GhoshCodes201/P7)**
+
+An open-source India travel platform for exploring, planning, budgeting, and guided trips — map + GPS first, open data next. Early-stage: foundation and ingestion/search are in place.
 
 <div align="center">
 
@@ -45,6 +49,8 @@ Every hero needs an origin story. These are the builds that show how I work.
 </div>
 
 **[DevPal AI](https://github.com/GhoshCodes201/devpal-ai)**
+
+A VS Code coding assistant with local Ollama models and optional cloud providers.
 
 <details>
 <summary><strong>More projects from the creek</strong></summary>
