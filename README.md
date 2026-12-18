@@ -78,8 +78,10 @@ Daily drivers: Python, TypeScript, JavaScript, React, Next.js, FastAPI, Supabase
 
 <table align="center">
 <tr>
-<td align="center"><img src="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&show_icons=true&amp;hide_border=true&amp;theme=radical" height="195" alt="GitHub stats card for Arunaditya Ghosh"></td>
-<td align="center"><img src="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&show=rank&amp;hide_border=true&amp;theme=radical" alt="GitHub rank card for Arunaditya Ghosh"></td>
+<td align="center"><img src="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&amp;show_icons=true&amp;hide_border=true&amp;theme=radical" height="195" alt="GitHub stats card for Arunaditya Ghosh"></td>
+</tr>
+<tr>
+<td align="center"><img src="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&amp;show=rank&amp;hide_border=true&amp;theme=radical" height="195" alt="GitHub rank card for Arunaditya Ghosh"></td>
 </tr>
 </table>
 
