@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="powersTitle powersDesc">
+  <title id="powersTitle">Powers and tools</title>
+  <desc id="powersDesc">A comic power grid listing Python, TypeScript, React and Next, FastAPI, security, and AI and LLM tools.</desc>
+  <defs>
+    <pattern id="dotsP" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.10"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="#0b0f1a"/>
+  <rect width="1200" height="320" fill="url(#dotsP)"/>
+
+  <rect x="40" y="28" width="430" height="52" fill="#ffd23f" stroke="#05070c" stroke-width="4"/>
+  <text x="66" y="63" fill="#05070c" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="24" font-weight="700" letter-spacing="2">POWERS &amp; TOOLS</text>
+  <text x="500" y="63" fill="#8fe9ff" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18" font-weight="700" letter-spacing="1.5">WHAT THIS HERO BRINGS TO THE TABLE</text>
+
+  <g font-family="Arial Black, Impact, sans-serif" font-weight="900" text-anchor="middle">
+    <rect x="40" y="100" width="176" height="190" fill="#ffd23f" stroke="#05070c" stroke-width="5"/>
+    <text x="128" y="140" fill="#05070c" font-family="'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" opacity="0.65">01</text>
+    <text x="128" y="190" fill="#05070c" font-size="34">PYTHON</text>
+    <text x="128" y="232" fill="#1b2b45" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Backend, automation,</text>
+    <text x="128" y="256" fill="#1b2b45" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">scripts and tooling.</text>
+
+    <rect x="230" y="100" width="176" height="190" fill="#35d6ff" stroke="#05070c" stroke-width="5"/>
+    <text x="318" y="140" fill="#05070c" font-family="'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" opacity="0.65">02</text>
+    <text x="318" y="186" fill="#05070c" font-size="26">TYPESCRIPT</text>
+    <text x="318" y="226" fill="#10203a" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Web apps and VS</text>
+    <text x="318" y="250" fill="#10203a" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Code tooling.</text>
+
+    <rect x="420" y="100" width="176" height="190" fill="#ff5a1f" stroke="#05070c" stroke-width="5"/>
+    <text x="508" y="140" fill="#05070c" font-family="'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" opacity="0.65">03</text>
+    <text x="508" y="184" fill="#f8f4e8" font-size="32">REACT</text>
+    <text x="508" y="222" fill="#f8f4e8" font-size="32">NEXT</text>
+    <text x="508" y="254" fill="#2a0b04" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Interfaces and</text>
+    <text x="508" y="278" fill="#2a0b04" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">product builds.</text>
+
+    <rect x="610" y="100" width="176" height="190" fill="#7b5cff" stroke="#05070c" stroke-width="5"/>
+    <text x="698" y="140" fill="#05070c" font-family="'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" opacity="0.65">04</text>
+    <text x="698" y="190" fill="#f8f4e8" font-size="34">FASTAPI</text>
+    <text x="698" y="232" fill="#e9e4ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">APIs and data</text>
+    <text x="698" y="256" fill="#e9e4ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">services.</text>
+
+    <rect x="800" y="100" width="176" height="190" fill="#f3ead7" stroke="#05070c" stroke-width="5"/>
+    <text x="888" y="140" fill="#05070c" font-family="'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" opacity="0.65">05</text>
+    <text x="888" y="188" fill="#05070c" font-size="28">SECURITY</text>
+    <text x="888" y="228" fill="#243044" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Pentesting and</text>
+    <text x="888" y="252" fill="#243044" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">authorized labs.</text>
+
+    <rect x="990" y="100" width="176" height="190" fill="#0b0f1a" stroke="#05070c" stroke-width="5"/>
+    <text x="1078" y="140" fill="#ffd23f" font-family="'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" opacity="0.8">06</text>
+    <text x="1078" y="182" fill="#ffd23f" font-size="28">AI /</text>
+    <text x="1078" y="212" fill="#ffd23f" font-size="28">LLM</text>
+    <text x="1078" y="250" fill="#d9d6cc" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Chat apps and</text>
+    <text x="1078" y="274" fill="#d9d6cc" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">local models.</text>
+  </g>
+</svg>

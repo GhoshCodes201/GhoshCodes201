@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="p3Title p3Desc">
+  <title id="p3Title">Project panel: DevPal AI</title>
+  <desc id="p3Desc">A comic panel for DevPal AI, a VS Code coding assistant with local and optional cloud models.</desc>
+  <defs>
+    <pattern id="dots3" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#0b0f1a" opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="340" fill="#f3ead7"/>
+  <rect width="1000" height="340" fill="url(#dots3)"/>
+  <rect x="10" y="10" width="980" height="320" fill="none" stroke="#0b0f1a" stroke-width="8"/>
+  <rect x="24" y="24" width="952" height="292" fill="none" stroke="#0b0f1a" stroke-width="2"/>
+
+  <text x="62" y="244" fill="none" stroke="#0b0f1a" stroke-width="2" font-family="Arial Black, Impact, sans-serif" font-size="176" font-weight="900" opacity="0.22">03</text>
+
+  <g>
+    <circle cx="300" cy="96" r="7" fill="#0b0f1a"/>
+    <path d="M300 103 V72" stroke="#0b0f1a" stroke-width="5"/>
+    <rect x="236" y="100" width="128" height="112" rx="20" fill="#fff8e8" stroke="#0b0f1a" stroke-width="5"/>
+    <rect x="258" y="132" width="26" height="22" rx="6" fill="#35d6ff" stroke="#0b0f1a" stroke-width="3"/>
+    <rect x="316" y="132" width="26" height="22" rx="6" fill="#35d6ff" stroke="#0b0f1a" stroke-width="3"/>
+    <path d="M272 176 Q300 196 328 176" fill="none" stroke="#0b0f1a" stroke-width="5" stroke-linecap="round"/>
+    <rect x="224" y="150" width="16" height="26" rx="6" fill="#0b0f1a"/>
+    <rect x="360" y="150" width="16" height="26" rx="6" fill="#0b0f1a"/>
+  </g>
+
+  <text x="430" y="154" fill="#0b0f1a" font-family="Arial Black, Impact, sans-serif" font-size="58" font-weight="900">DEVPAL AI</text>
+  <text x="432" y="194" fill="#0b0f1a" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="19" font-weight="700" letter-spacing="1.2">VS CODE CODING ASSISTANT</text>
+  <text x="432" y="238" fill="#243044" font-family="Arial, Helvetica, sans-serif" font-size="22">A VS Code coding assistant with local</text>
+  <text x="432" y="268" fill="#243044" font-family="Arial, Helvetica, sans-serif" font-size="22">Ollama models and optional cloud providers.</text>
+
+  <g font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="430" y="285" width="82" height="32" fill="#0b0f1a"/>
+    <text x="471" y="305" fill="#f8f4e8">TS</text>
+    <rect x="524" y="285" width="142" height="32" fill="#0b0f1a"/>
+    <text x="595" y="305" fill="#f8f4e8">VS CODE</text>
+    <rect x="678" y="285" width="146" height="32" fill="#0b0f1a"/>
+    <text x="751" y="305" fill="#f8f4e8">OLLAMA</text>
+  </g>
+</svg>

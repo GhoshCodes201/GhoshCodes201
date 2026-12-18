@@ -1,70 +1,94 @@
 <div align="center">
 
-<img src="./assets/portfolio-hero.svg" width="100%" alt="Dark navy portfolio banner introducing Arunaditya Ghosh as a software builder" />
-
-<a href="https://ghoshcodes201.github.io/GhoshCodes201/"><img src="https://img.shields.io/badge/OPEN-PERSONAL%20PORTFOLIO-23BFD3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open personal portfolio website" /></a>
-
-<a href="https://github.com/GhoshCodes201?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-142743?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" /></a>
-<a href="https://www.linkedin.com/in/arunaditya-ghosh-b0b81b293"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-<a href="https://gitora.onrender.com/"><img src="https://img.shields.io/badge/OPEN-GITORA-37B8D0?style=for-the-badge&logo=github&logoColor=white" alt="Open Gitora" /></a>
+<img src="assets/hero.svg" width="100%" alt="Comic-book cover for Arunaditya Ghosh: a caped hero stands on a rooftop beside a city skyline, with the name Arunaditya Ghosh, the caption BIG IDEAS. CLEAN CODE., and a POW! starburst.">
 
 </div>
 
----
+<p align="center">
+  <a href="https://ghoshcodes201.github.io/GhoshCodes201/"><img src="https://img.shields.io/badge/PORTFOLIO-ffd23f-05070c?style=for-the-badge&logo=githubpages&logoColor=05070c" alt="Open personal portfolio"></a>
+  <a href="https://github.com/GhoshCodes201?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-1b2b45-8fe9ff?style=for-the-badge&logo=github&logoColor=8fe9ff" alt="Explore GitHub projects"></a>
+  <a href="https://www.linkedin.com/in/arunaditya-ghosh-b0b81b293"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2-f8f4e8?style=for-the-badge&logo=linkedin&logoColor=f8f4e8" alt="Connect on LinkedIn"></a>
+</p>
+
+## ⚡ CHAPTER ONE: THE HERO
+
+I'm **Arunaditya Ghosh**, a CSE developer in India. I build practical software — developer tools, AI assistants, and travel products — and I like turning a messy problem into something small, useful, and better than before.
+
+> **BIG IDEAS. CLEAN CODE.** The whole philosophy, basically.
+
+Currently building: **Gitora**, **P7**, and **DevPal AI**.
+
+## 📖 CHAPTER TWO: THE ORIGIN STORY
+
+Every hero needs an origin story. These are the builds that show how I work.
 
 <div align="center">
 
-[ABOUT](#about-me)　·　[PROJECTS](#selected-projects)　·　[TOOLKIT](#toolkit)　·　[CONTACT](#keep-in-touch)
+<img src="assets/panel-gitora.svg" width="100%" alt="Comic project panel for Gitora, a tool that turns GitHub activity into a developer intelligence score.">
 
 </div>
 
-## About Me
+**[Gitora](https://github.com/GhoshCodes201/gitora)** · [Live demo](https://gitora.onrender.com/)
 
-I'm a CSE developer based in India who enjoys turning ideas into useful software. My projects span developer tools, AI experiments, and web products, with a focus on practical solutions.
+<div align="center">
 
-## Selected Projects
+<img src="assets/panel-p7.svg" width="100%" alt="Comic project panel for P7, an open-source India travel platform with maps, guides, and trip planning.">
 
-### [Gitora](https://github.com/GhoshCodes201/gitora)
+</div>
 
-Turns GitHub activity into developer intelligence by distilling activity, consistency, project quality, and open-source signals.
+**[P7 — India Travel](https://github.com/GhoshCodes201/P7)** · Early-stage: foundation and ingestion/search are in place; full data coverage is still in progress.
 
-**Built with:** Python · TypeScript　|　[Repository](https://github.com/GhoshCodes201/gitora) · [Live demo](https://gitora.onrender.com/)
+<div align="center">
 
-### [P7 — India Travel](https://github.com/GhoshCodes201/P7)
+<img src="assets/panel-devpal.svg" width="100%" alt="Comic project panel for DevPal AI, a VS Code coding assistant with local and optional cloud models.">
 
-An India travel-platform project in early development: the foundation and initial ingestion/search components are in place; full data coverage remains in progress.
+</div>
 
-**Built with:** Next.js · TypeScript · Python　|　[Explore the repository](https://github.com/GhoshCodes201/P7)
-
-### [DevPal AI](https://github.com/GhoshCodes201/devpal-ai)
-
-A VS Code coding assistant with local Ollama support and optional cloud providers.
-
-**Built with:** TypeScript · VS Code　|　[Explore the repository](https://github.com/GhoshCodes201/devpal-ai)
+**[DevPal AI](https://github.com/GhoshCodes201/devpal-ai)**
 
 <details>
-  <summary><strong>More projects & experiments</strong></summary>
+<summary><strong>More projects from the creek</strong></summary>
 
-  - [MAT Standards Chatbot](https://github.com/GhoshCodes201/MATCHATBOT_Repo) — AI-driven MAT standards chatbot for public health
-  - [One-Tap Emergency Assistant](https://github.com/GhoshCodes201/YELLOWNARCISO_AMUHACKS5.0) — AMUHACKS 5.0 project
-  - [Lead-Gen Automation](https://github.com/GhoshCodes201/Lead-Gen-Automation-Python)
-  - [Outpatient Bookings](https://github.com/GhoshCodes201/outpatient-bookings)
-  - [Superplane](https://github.com/GhoshCodes201/superplane)
+- [SecureDev_Vault](https://github.com/GhoshCodes201/SecureDev_Vault) — security-first snippet manager that scans for vulnerabilities and hardcoded secrets (Next.js, Supabase).
+- [SentinelX](https://github.com/GhoshCodes201/SentinelX) — quick web pentesting toolkit in Python; built for ethical security learning and authorized testing only.
+- [MATCHATBOT](https://github.com/GhoshCodes201/MATCHATBOT_Repo) — AI-driven MAT standards chatbot for public health Scotland.
+- [YELLOWNARCISO](https://github.com/GhoshCodes201/YELLOWNARCISO_AMUHACKS5.0) — one-tap emergency assistant built for AMUHACKS 5.0.
 
-  [Browse all public repositories →](https://github.com/GhoshCodes201?tab=repositories)
+**[Browse all public repositories →](https://github.com/GhoshCodes201?tab=repositories)**
 
 </details>
 
-## Toolkit
+## ⚡ CHAPTER THREE: POWERS & TOOLS
 
-<p>
-  <img src="https://img.shields.io/badge/Python-142743?style=flat-square&logo=python&logoColor=62D9E9" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-142743?style=flat-square&logo=typescript&logoColor=62D9E9" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-142743?style=flat-square&logo=javascript&logoColor=62D9E9" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-142743?style=flat-square&logo=react&logoColor=62D9E9" alt="React" />
-  <img src="https://img.shields.io/badge/FastAPI-142743?style=flat-square&logo=fastapi&logoColor=62D9E9" alt="FastAPI" />
+<div align="center">
+
+<img src="assets/powers.svg" width="100%" alt="Comic power grid listing Python, TypeScript, React and Next, FastAPI, security, and AI and LLM tools.">
+
+</div>
+
+Daily drivers: Python, TypeScript, JavaScript, React, Next.js, FastAPI, Supabase, Git/GitHub. I'm comfortable across Python and TypeScript codebases, and I do security work only in authorized labs and learning environments.
+
+## 📊 CHAPTER FOUR: THE SCOREBOARD
+
+<table align="center">
+<tr>
+<td align="center"><img src="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&show_icons=true&amp;hide_border=true&amp;theme=radical" height="195" alt="GitHub stats card for Arunaditya Ghosh"></td>
+<td align="center"><img src="https://github-readme-stats.vercel.app/api?username=GhoshCodes201&show=rank&amp;hide_border=true&amp;theme=radical" alt="GitHub rank card for Arunaditya Ghosh"></td>
+</tr>
+</table>
+
+## 🦸 CHAPTER FIVE: KEEP IN TOUCH
+
+Project talks, collaborations, or a good comic recommendation — all welcome.
+
+<p align="center">
+  <a href="https://github.com/GhoshCodes201"><img src="https://img.shields.io/badge/GITHUB-181717-f8f4e8?style=for-the-badge&logo=github&logoColor=f8f4e8" alt="GitHub profile"></a>
+  <a href="https://www.linkedin.com/in/arunaditya-ghosh-b0b81b293"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2-f8f4e8?style=for-the-badge&logo=linkedin&logoColor=f8f4e8" alt="LinkedIn profile"></a>
+  <a href="https://ghoshcodes201.github.io/GhoshCodes201/"><img src="https://img.shields.io/badge/PORTFOLIO-ffd23f-05070c?style=for-the-badge&logo=githubpages&logoColor=05070c" alt="Personal portfolio"></a>
 </p>
 
-## Keep In Touch
+<div align="center">
 
-For project conversations or collaborations, find me on [LinkedIn](https://www.linkedin.com/in/arunaditya-ghosh-b0b81b293) or explore my [GitHub repositories](https://github.com/GhoshCodes201?tab=repositories).
+<img src="assets/end.svg" width="100%" alt="Comic closing banner that says THE END, with a FIN. starburst and a thank-you for reading.">
+
+</div>

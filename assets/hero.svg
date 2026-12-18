@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Arunaditya Ghosh — comic book cover</title>
+  <desc id="heroDesc">A dark comic-book panel with the name Arunaditya Ghosh, a caped hero standing on a rooftop, and the words big ideas, clean code.</desc>
+  <defs>
+    <pattern id="halftone" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.7" fill="#ffffff" opacity="0.10"/>
+    </pattern>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1120"/>
+      <stop offset="1" stop-color="#132036"/>
+    </linearGradient>
+    <linearGradient id="cape" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2b45"/>
+      <stop offset="1" stop-color="#0a1120"/>
+    </linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="640" fill="url(#sky)"/>
+  <rect width="1200" height="640" fill="url(#halftone)"/>
+
+  <rect x="10" y="10" width="1180" height="620" fill="none" stroke="#05070c" stroke-width="20"/>
+  <rect x="24" y="24" width="1152" height="592" fill="none" stroke="#ffd23f" stroke-width="3" opacity="0.9"/>
+
+  <rect x="48" y="44" width="430" height="46" fill="#ffd23f" stroke="#05070c" stroke-width="4"/>
+  <text x="72" y="75" fill="#05070c" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="20" font-weight="700" letter-spacing="1.6">GITHUB PROFILE  •  VOL. 001</text>
+
+  <text x="56" y="210" fill="#ff5a1f" font-family="Arial Black, Impact, sans-serif" font-size="74" font-weight="900" letter-spacing="0">ARUNADITYA</text>
+  <text x="48" y="204" fill="#f8f4e8" font-family="Arial Black, Impact, sans-serif" font-size="74" font-weight="900" letter-spacing="0">ARUNADITYA</text>
+
+  <text x="56" y="346" fill="#ff5a1f" font-family="Arial Black, Impact, sans-serif" font-size="124" font-weight="900" letter-spacing="1">GHOSH</text>
+  <text x="48" y="338" fill="#ffd23f" stroke="#05070c" stroke-width="10" paint-order="stroke" font-family="Arial Black, Impact, sans-serif" font-size="124" font-weight="900" letter-spacing="1">GHOSH</text>
+
+  <text x="52" y="402" fill="#8fe9ff" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="22" font-weight="700" letter-spacing="4">CSE DEVELOPER   /   INDIA   /   OPEN SOURCE</text>
+  <rect x="52" y="420" width="320" height="6" fill="#35d6ff"/>
+
+  <rect x="48" y="452" width="640" height="132" fill="#ffd23f" stroke="#05070c" stroke-width="5"/>
+  <text x="74" y="488" fill="#05070c" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" font-weight="700" letter-spacing="3">CAPTION</text>
+  <text x="72" y="536" fill="#05070c" font-family="Arial Black, Impact, sans-serif" font-size="42" font-weight="900">BIG IDEAS.</text>
+  <text x="72" y="584" fill="#05070c" font-family="Arial Black, Impact, sans-serif" font-size="42" font-weight="900">CLEAN CODE.</text>
+
+  <g>
+    <rect x="780" y="430" width="70" height="210" fill="#0d1727"/>
+    <rect x="858" y="380" width="46" height="260" fill="#0d1727"/>
+    <rect x="912" y="450" width="90" height="190" fill="#0d1727"/>
+    <rect x="1010" y="400" width="60" height="240" fill="#0d1727"/>
+    <rect x="1078" y="430" width="90" height="210" fill="#0d1727"/>
+    <rect x="1176" y="470" width="40" height="170" fill="#0d1727"/>
+
+    <g fill="#35d6ff" opacity="0.55">
+      <rect x="792" y="450" width="10" height="10"/><rect x="816" y="450" width="10" height="10"/>
+      <rect x="792" y="480" width="10" height="10"/><rect x="816" y="510" width="10" height="10"/>
+      <rect x="866" y="400" width="8" height="8"/><rect x="886" y="430" width="8" height="8"/>
+      <rect x="924" y="470" width="10" height="10"/><rect x="952" y="470" width="10" height="10"/>
+      <rect x="924" y="510" width="10" height="10"/><rect x="1022" y="420" width="8" height="8"/>
+      <rect x="1042" y="460" width="8" height="8"/><rect x="1090" y="450" width="10" height="10"/>
+      <rect x="1114" y="490" width="10" height="10"/><rect x="1188" y="490" width="8" height="8"/>
+    </g>
+    <g fill="#ffd23f" opacity="0.75">
+      <rect x="866" y="460" width="8" height="8"/><rect x="1022" y="490" width="8" height="8"/>
+      <rect x="1090" y="510" width="10" height="10"/>
+    </g>
+  </g>
+
+  <circle cx="1150" cy="160" r="72" fill="#ffd23f" opacity="0.18" filter="url(#softGlow)"/>
+  <circle cx="1150" cy="160" r="42" fill="#ffd23f"/>
+
+  <path d="M1090 40 L1114 88.4 L1168 85 L1138 130 L1168 175 L1114 171.6 L1090 220 L1066 171.6 L1012 175 L1042 130 L1012 85 L1066 88.4 Z" fill="#ffd23f" stroke="#05070c" stroke-width="5"/>
+  <text x="1090" y="154" text-anchor="middle" fill="#05070c" font-family="Arial Black, Impact, sans-serif" font-size="54" font-weight="900">POW!</text>
+
+  <path d="M980 320 C 900 340, 860 440, 880 560 L 1000 520 L 1040 560 C 1080 450, 1060 350, 1040 320 Z" fill="url(#cape)" stroke="#ff5a1f" stroke-width="4"/>
+
+  <rect x="985" y="430" width="26" height="130" fill="#0a1120"/>
+  <rect x="1025" y="430" width="26" height="130" fill="#0a1120"/>
+  <rect x="974" y="545" width="46" height="20" rx="6" fill="#ffd23f" stroke="#05070c" stroke-width="3"/>
+  <rect x="1018" y="545" width="46" height="20" rx="6" fill="#ffd23f" stroke="#05070c" stroke-width="3"/>
+
+  <path d="M975 320 L1045 320 L1040 440 L980 440 Z" fill="#1b2b45" stroke="#05070c" stroke-width="4"/>
+  <circle cx="1010" cy="380" r="30" fill="#ff5a1f" stroke="#05070c" stroke-width="4"/>
+  <path d="M1010 358 L998 382 L1006 382 L1002 402 L1022 374 L1012 374 Z" fill="#f8f4e8"/>
+
+  <path d="M978 335 L930 420" stroke="#0a1120" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="926" cy="424" r="15" fill="#ffd23f" stroke="#05070c" stroke-width="3"/>
+  <path d="M1042 340 L1095 290" stroke="#0a1120" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="1100" cy="286" r="15" fill="#ffd23f" stroke="#05070c" stroke-width="3"/>
+
+  <circle cx="1010" cy="278" r="42" fill="#0a1120" stroke="#ff5a1f" stroke-width="5"/>
+  <path d="M984 270 L1036 270 L1028 288 L992 288 Z" fill="#35d6ff"/>
+
+  <rect x="900" y="560" width="300" height="14" fill="#2a3648" stroke="#05070c" stroke-width="3"/>
+  <rect x="900" y="574" width="300" height="6" fill="#1b2b45"/>
+
+  <rect x="780" y="600" width="420" height="40" fill="#ff5a1f" stroke="#05070c" stroke-width="4"/>
+  <text x="990" y="627" text-anchor="middle" fill="#f8f4e8" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="20" font-weight="700" letter-spacing="3">BUILD • SHIP • REPEAT</text>
+</svg>
